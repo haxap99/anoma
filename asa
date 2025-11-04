@@ -1,0 +1,5 @@
+ print(f"Current Ethereum price: ${data['ethereum']['usd']}")
+
+if __name__ == "__main__":
+    get_crypto_prices()
+go
